@@ -1,0 +1,156 @@
+.carousel-inner .carousel-item {
+    height: 100vh;
+    position: relative;
+}
+
+.carousel-inner .carousel-item img {
+    height: 100%;
+    object-fit: cover;
+    filter: grayscale(0.8);
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.204);
+    z-index: 1;
+}
+
+.overlay h1 {
+    font-size: 2.5rem;
+    text-align: center;
+}
+
+.card img {
+    width: 6rem;
+
+}
+
+
+#info-section .card-body .link {
+    color: #3b2f2f;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+
+#productos-section .categoria-titulo {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #3b2f2f;
+    border-left: 6px solid #a36a3b;
+    padding-left: 10px;
+}
+
+#productos-section .card {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    border: none;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+#productos-section .card-img-top {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-top-left-radius: 0.5rem;
+    border-top-right-radius: 0.5rem;
+}
+
+#productos-section .card-body {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+#productos-section .card-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+#productos-section .card-text {
+    font-size: 0.95rem;
+    color: #333;
+}
+
+
+@media (min-width: 576px) {
+    #productos-section .card-img-top {
+        height: 200px;
+    }
+}
+
+@media (min-width: 768px) {
+    #productos-section .card-img-top {
+        height: 220px;
+    }
+}
+
+
+
+.main-reg {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    min-height: 100vh;
+    background-color: #f4f4f4;
+}
+
+.main-reg h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.main-reg .form-container {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+}
+
+.main-reg form {
+    display: flex;
+    flex-direction: column;
+}
+
+.main-reg label {
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.main-reg .error {
+    color: red;
+    font-size: 12px;
+    margin-bottom: 10px;
+    display: none;
+}
+
+.main-reg button {
+    margin-top: 10px;
+}
+
+
+@media (min-width: 768px) {
+    .main-reg .form-container {
+        padding: 30px;
+    }
+
+    .main-reg button {
+        padding: 12px;
+        font-size: 1rem;
+    }
+}
+
+@media (min-width: 992px) {
+    .main-reg .form-container {
+        padding: 40px;
+    }
+}
